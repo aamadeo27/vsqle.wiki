@@ -1,14 +1,12 @@
-# VSQLE
-Web based SQL editor for VoltDB
-
 ## Getting Started
+VSQLE is a web based SQL editor for VoltDB.
 Download or clone the project
 ```
 git clone https://github.com/aamadeo27/vsqle.git
 ```
 ### Prerequisites
 
-Node v8 or later
+[NodeJS](https://nodejs.org) v8 or later
 
 ### Installing
 ```
