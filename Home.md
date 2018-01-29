@@ -16,6 +16,14 @@ npm run build
 cd server/
 npm install
 ```
+
+## Run
+```
+cd server/
+node index.js
+```
+
+
 ## How to use
 - [Projects](https://github.com/aamadeo27/vsqle/wiki/Projects)
 
