@@ -16,7 +16,7 @@ In the configuration menu it's specified the information necessary to connect to
 4. Timeout
 
 Every time the configuration is updated, the schema is updated also.
-The information is stored in the localStorage of the browser. **This is a current vulnerability of the app, because it stores the password as a plain text.**
+The information is stored in the localStorage of the browser. **This is a current vulnerability of the app, because it stores the password as a plain text : [Password Stored in Client](https://github.com/aamadeo27/vsqle/issues/1) .**
 
 ## Project Management
 A Project can be created to save folders and files related to it. This data is stored in the localStorage of the browser.
