@@ -13,14 +13,14 @@ git clone https://github.com/aamadeo27/vsqle.git
 cd client/
 npm install
 npm run build
-cd server/
+cd ../server/
 npm install
 ```
 
 ## Run
 ```
 cd server/
-node index.js
+node server.js
 ```
 
 
