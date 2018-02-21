@@ -13,14 +13,12 @@
 
 ## Configuration
 In the configuration menu it's specified the information necessary to connect to a VoltDB node
-1. Hostname: The hostname to the data base node. It can't be a list because it doesn't connect using a driver but instead uses the web API of the server.
 
-2. Username: The username in the database
-3. Password: Password of the database
-4. Timeout: The time that'll wait the request before throwing a Timeout Error.
+1. Use Local Time: It shows dates using the local timezone, otherwise it'll display dates in GMT-0.
+2. Enable debug logging : To log debug messages in the console.
+3. Connections: A list of connections, where a connection defines a set of nodes that will use to start a connection to VoltDB.
 
-Every time the configuration is updated, the schema is also updated.
-The information is stored in the localStorage of the browser. **This is a current vulnerability of the app, because it stores the password as a plain text : [Password Stored in Client](https://github.com/aamadeo27/vsqle/issues/1) .**
+To log in a server you have to choose a _Connection_ and provide the user/password. Every time a connection to the database is made, the schema in the editor is reloaded.
 
 ## Project Management
 A Project can be created to save folders and files related to it. This data is stored in the localStorage of the browser.
@@ -77,4 +75,4 @@ Opens variable window.
 ## Variables
 Variables can be used in any tab using the syntax ${variableName}.
 
-For exampl if we have a variable `var` defined to `'crab'`, Then we could run `select * from animals where name = ${var}` and that will run as `select * from animals where name = 'crab'`
+For example if we have a variable `var` defined to `'crab'`, Then we could run `select * from animals where name = ${var}` and that will run as `select * from animals where name = 'crab'`
