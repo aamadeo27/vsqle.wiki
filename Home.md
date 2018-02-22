@@ -45,5 +45,4 @@ npm install
 cd server/
 node server.js
 ```
-
-![Screenshot](https://i.imgur.com/dIIu5J6.png)
+![Screenshot](https://i.imgur.com/9Xk8vBh.png)
