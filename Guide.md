@@ -9,7 +9,9 @@
 
 5. [Results](#results)
 
-6. [Select Queries](#queries)
+6. [Execution of Stored Procedures](#execution-of-stored-procedures)
+
+7. [Select Queries](#select-queries)
 
 ## Configuration
 In the configuration menu it's specified the information necessary to connect to a VoltDB node
@@ -76,3 +78,26 @@ Opens variable window.
 Variables can be used in any tab using the syntax ${variableName}.
 
 For example if we have a variable `var` defined to `'crab'`, Then we could run `select * from animals where name = ${var}` and that will run as `select * from animals where name = 'crab'`
+
+## Execution of Stored Procedures
+A stored procedure can be invoked using the "exec" command in the form of : 
+```
+exec <StoredProcedureName> <arg1> <arg2> ... <argN>
+```
+### Arguments format
+| Type | Example
+|:--------------:|:---:|
+| String | 'string-content' |
+| Integer | 123456I |
+| Long | 123456L |
+| Float | 123.456F |
+| Double | 123.456D |
+| Timestamp | '2014-02-01 10:50:57'T |
+
+## Select Queries
+The select queries by default are specified with "limit 7", so the entire table isn't brought back from the query. In the header of the result are buttons to load the next 7 rows and the rest of the rows.
+
+There's also the option to download the result in CSV, XLS or SQL(insert) formats.
+Also the result can be copied to a new tab in SQL format or a VoltTableJSON format to a variable that can be used in the invocation of a store procedure*.
+
+*Not currently implemented.
