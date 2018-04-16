@@ -13,6 +13,8 @@
 
 7. [Select Queries](#select-queries)
 
+8. [Analysis](#analysis)
+
 ## Configuration
 In the configuration menu it's specified the information necessary to connect to a VoltDB node
 
@@ -101,3 +103,6 @@ There's also the option to download the result in CSV, XLS or SQL(insert) format
 Also the result can be copied to a new tab in SQL format or a VoltTableJSON format to a variable that can be used in the invocation of a store procedure*.
 
 *Not currently implemented.
+
+## Analysis
+It's possible to parse and summarize the information returned of the Stored Procedure @Statistics, using the command `analyze <StoredProcedureName>` that will summarize the information related to that stored procedure. Divided in per node, per partition, per statement statistics, and general statistics.
